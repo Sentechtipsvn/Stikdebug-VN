@@ -64,6 +64,16 @@
       "tintColor": "34C759",
       "versions": [
         {
+          "version": "0.9.4",
+          "buildVersion": "21",
+          "date": "2026-11-30T22:58:29Z",
+          "downloadURL": "https://github.com/Sentechtipsvn/Sweep/releases/download/sendeli-0.9.4-build21/Sendeli-0.9.4-build21.ipa",
+          "size": 4378481,
+          "sha256": "c61e9804c85d88c8ac958561bfb2a0327828609b6a47cc45a27c7f17ed0cb477",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Bản kiểm thử. Chạm và thu phóng ảnh phiếu gốc. Báo cáo chuẩn bị đủ JPEG theo thứ tự chọn, giữ lời báo cáo và hỏi xác nhận nhóm đã nhận. Cài đặt chia bốn nhóm. Trong Vị trí, nút chỉ đường ngang địa chỉ, nút gọi ngang số điện thoại."
+        },
+        {
           "version": "0.9.3",
           "buildVersion": "20",
           "date": "2026-11-28",
