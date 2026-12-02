@@ -64,6 +64,16 @@
       "tintColor": "34C759",
       "versions": [
         {
+          "version": "0.9.8",
+          "buildVersion": "26",
+          "date": "2026-12-02T23:13:42Z",
+          "downloadURL": "https://github.com/Sentechtipsvn/Sweep/releases/download/sendeli-0.9.8-build26/Sendeli-0.9.8-build26.ipa",
+          "size": 4395751,
+          "sha256": "1d8cf6789baebdf753c029e0319cf1cfaeeccf10cddd57a66ce757108fcc62ed",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Chia sẻ tối đa 4 ảnh từ báo cáo. Khi mở lại nháp còn chỗ, Sendeli thêm ảnh giao dịch mới và giữ lựa chọn trước đó. Gửi lại riêng từng ảnh kể cả khi tệp khác bị lỗi. Nếu cần, chọn “Lưu ảnh để gửi từ Zalo”, rồi mở nhóm để gửi từ thư viện. Lời báo cáo được sao chép để dán."
+        },
+        {
           "version": "0.9.6",
           "buildVersion": "24",
           "date": "2026-12-02T18:03:08Z",
