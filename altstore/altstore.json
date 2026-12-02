@@ -64,6 +64,16 @@
       "tintColor": "34C759",
       "versions": [
         {
+          "version": "0.9.5",
+          "buildVersion": "22",
+          "date": "2026-12-02T14:39:50Z",
+          "downloadURL": "https://github.com/Sentechtipsvn/Sweep/releases/download/sendeli-0.9.5-build22/Sendeli-0.9.5-build22.ipa",
+          "size": 4383035,
+          "sha256": "9bcc5fbc6cfb10696bb80317be310d9b5876cee7590ea5122e1f566512e846e4",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Bản kiểm thử. Gửi cùng lúc 1–4 ảnh JPEG theo thứ tự đã chọn. Sendeli kiểm tra đủ dữ liệu trước khi mở Zalo và chỉ rõ ảnh lỗi để thử lại. Sếp xác nhận sau khi nhóm nhận đủ ảnh."
+        },
+        {
           "version": "0.9.4",
           "buildVersion": "21",
           "date": "2026-11-30T22:58:29Z",
