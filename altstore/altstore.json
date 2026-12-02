@@ -64,6 +64,16 @@
       "tintColor": "34C759",
       "versions": [
         {
+          "version": "0.9.6",
+          "buildVersion": "24",
+          "date": "2026-12-02T18:03:08Z",
+          "downloadURL": "https://github.com/Sentechtipsvn/Sweep/releases/download/sendeli-0.9.6-build24/Sendeli-0.9.6-build24.ipa",
+          "size": 4390344,
+          "sha256": "469980077196fbcc6911b7a2ff259f5b9bdec31a8e5d93477831b51a9552ec90",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Gửi cùng lúc 1–4 ảnh bằng đối tượng ảnh iOS. Đơn chuyển khoản sau có thể kèm ảnh giao dịch. Nếu nhóm đã nhận phiếu, chọn đúng ảnh giao dịch trong mục “Gửi riêng ảnh còn thiếu”. Xác nhận đã gửi sau khi nhóm nhận đủ ảnh."
+        },
+        {
           "version": "0.9.5",
           "buildVersion": "22",
           "date": "2026-12-02T14:39:50Z",
